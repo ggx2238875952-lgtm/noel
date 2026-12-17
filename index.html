@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover"
+  />
+  <meta name="theme-color" content="#030919" />
+  <title>星夜圣诞树 · Noël Drive</title>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <canvas id="sky"></canvas><canvas id="lights"></canvas
+    ><canvas
+      id="fx"
+      aria-label="星空下的圣诞树，轻点放烟花，左右旋转、上下俯仰"
+    ></canvas>
+    <header>
+      <nav>
+        <button id="sound" title="播放音乐" aria-label="播放音乐">
+          <svg viewBox="0 0 24 24">
+            <path d="M11 4 5.5 9H2v6h3.5l5.5 5Z" />
+            <path class="off" d="m16 9 6 6m0-6-6 6" />
+            <path class="on" d="M15 8q4 4 0 8m3-11q7 7 0 14" />
+          </svg>
+        </button>
+        <button id="hide" title="隐藏界面" aria-label="隐藏界面">
+          <svg viewBox="0 0 24 24">
+            <path d="M1 12Q12-4 23 12 12 28 1 12Z" />
+            <circle cx="12" cy="12" r="3.4" />
+          </svg>
+        </button>
+        <button id="full" title="全屏" aria-label="全屏">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <div class="wish">
+      <div class="script">Merry<br /><span>Christmas</span></div>
+      <div class="rule"><b></b></div>
+      <div id="line">感谢这个圣诞有你在身边</div>
+    </div>
+    <footer>
+      <div class="themes">
+        <button aria-pressed="true"><em></em>鎏金</button
+        ><button><em></em>冰晶</button><button><em></em>绯樱</button>
+      </div>
+      <i></i>
+      <button id="show">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M12 22q1-10-7-11m7 11q1-9 8-9M12 2v4m5-2-2.2 3M6 4l2.5 3M2 8l4 1m12 0 4-1M3 17l2 1m15-1-2 1M12 9v2"
+          /></svg
+        >烟花秀
+      </button>
+      <button id="edit">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M3 10v11h18V10M2 6.8h20v4H2zM12 7v14m0-14C2 7 5-3 12 7c7-10 10 0 0 0Z"
+          /></svg
+        >设置
+      </button>
+    </footer>
+    <dialog id="card">
+      <form id="form">
+        <label for="words">写下你的圣诞祝福</label
+        ><input
+          id="words"
+          maxlength="18"
+          autocomplete="off"
+          placeholder="感谢这个圣诞有你在身边"
+        /><small>作者　抖音 @小郭玩车</small>
+        <div>
+          <button type="button" id="replay">重播开场</button
+          ><button type="button" id="cancel">取消</button
+          ><button class="ok">点亮祝福</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="tip" role="status"></div>
+    <script src="landscape.js"></script>
+    <script src="tree.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
